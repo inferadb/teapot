@@ -13,7 +13,7 @@ categories = ["command-line-interface", "gui"]
 
 [dependencies]
 # Builder pattern macros
-bon = "3.8"
+bon = "3.9"
 
 # Error handling
 thiserror = "2"
